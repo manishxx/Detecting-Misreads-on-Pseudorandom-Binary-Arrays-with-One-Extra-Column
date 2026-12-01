@@ -1,0 +1,6 @@
+arrays found: 40 | distinct up to translation: 40
+linear / non-linear: {False: 40}
+non-linear: +1 col miss % min 1.06 max 8.11; arrays with 0%: 0
+non-linear: +1 row miss % min 8.73 max 24.60
+non-linear: median (mean of two middle values for an even count) +1 col 3.70, +1 row 16.27
+Lemma 1 (edge columns never miss) held for all

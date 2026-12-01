@@ -1,0 +1,4 @@
+register: x^9 + x^8 + x^7 + x^6 + x^3 + x^2 + 1 | primitive: True
+floor: 7x73
+flip bit (row 0, col 1) of the 3x4 window at (0,0) -> found at [[5, 20]]
+miss rate with 3x4 windows: 24.95% | formula 1/4*(1-1/511) = 24.95%

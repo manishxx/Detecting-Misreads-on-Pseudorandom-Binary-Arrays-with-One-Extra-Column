@@ -1,0 +1,15 @@
+== 63x65 floor, r x c = 6x2, 144 shift registers (all primitive polynomials of degree 12)
+  6x3 (+1 col, 18 bits): min 0.00%  median 0.00%  max 0.00%  registers at 0%: 144/144
+  7x2 (+1 row, 14 bits): min 28.56%  median 28.56%  max 57.13%  registers at 0%: 0/144
+  8x2 (+2 rows, 16 bits): min 0.00%  median 12.50%  max 37.49%  registers at 0%: 48/144
+  9x2 (+3 rows, 18 bits): min 0.00%  median 0.00%  max 22.22%  registers at 0%: 96/144
+== 7x73 floor, r x c = 3x3, 48 shift registers (all primitive polynomials of degree 9)
+  3x4 (+1 col, 12 bits): min 0.00%  median 0.00%  max 24.95%  registers at 0%: 36/48
+  4x3 (+1 row, 12 bits): min 24.95%  median 24.95%  max 24.95%  registers at 0%: 0/48
+== 3x85 floor, r x c = 2x4, 16 shift registers (all primitive polynomials of degree 8)
+  2x5 (+1 col, 10 bits): min 0.00%  median 19.92%  max 19.92%  registers at 0%: 4/16
+  3x4 (+1 row, 12 bits): min 0.00%  median 0.00%  max 0.00%  registers at 0%: 16/16
+== 3x341 floor, r x c = 2x5, 60 shift registers (all primitive polynomials of degree 10)
+  2x6 (+1 col, 12 bits): min 0.00%  median 16.65%  max 49.95%  registers at 0%: 16/60
+  3x5 (+1 row, 15 bits): min 0.00%  median 0.00%  max 0.00%  registers at 0%: 60/60
+63x65, 6x4 windows: min distance over all 144 registers: min 3 max 5

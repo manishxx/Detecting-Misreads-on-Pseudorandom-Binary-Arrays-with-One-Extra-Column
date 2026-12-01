@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+# outputs written by run_all.py (compare them with expected/)
+results/
+# compiled search program
+c/search_7x9
+search_7x9
+figures/*.pdf
+.ipynb_checkpoints/

@@ -1,0 +1,20 @@
+63x65 read 7x2: 144 registers, mismatches 0, miss% min 28.56 max 57.13, registers at 0%: 0
+63x65 read 8x2: 144 registers, mismatches 0, miss% min 0.0 max 37.49, registers at 0%: 48
+63x65 read 9x2: 144 registers, mismatches 0, miss% min 0.0 max 22.22, registers at 0%: 96
+63x65 read 10x2: 144 registers, mismatches 0, miss% min 0.0 max 10.0, registers at 0%: 96
+7x9 read 4x2: 6 registers, mismatches 0, miss% min 24.6 max 24.6, registers at 0%: 0
+7x9 read 5x2: 6 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 6
+7x9 read 6x2: 6 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 6
+7x73 read 4x3: 48 registers, mismatches 0, miss% min 24.95 max 24.95, registers at 0%: 0
+7x73 read 5x3: 48 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 48
+7x73 read 6x3: 48 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 48
+15x17 read 5x2: 16 registers, mismatches 0, miss% min 39.84 max 39.84, registers at 0%: 0
+15x17 read 6x2: 16 registers, mismatches 0, miss% min 16.6 max 16.6, registers at 0%: 0
+15x17 read 7x2: 16 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 16
+15x17 read 9x2: 16 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 16
+31x33 read 6x2: 60 registers, mismatches 0, miss% min 16.65 max 49.95, registers at 0%: 0
+31x33 read 7x2: 60 registers, mismatches 0, miss% min 0.0 max 14.27, registers at 0%: 40
+31x33 read 9x2: 60 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 60
+7x585 read 4x4: 20 registers, mismatches 0, miss% min 24.99 max 24.99, registers at 0%: 0
+7x585 read 5x4: 20 registers, mismatches 0, miss% min 0.0 max 0.0, registers at 0%: 20
+ALL OK

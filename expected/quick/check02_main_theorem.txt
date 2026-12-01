@@ -1,0 +1,5 @@
+r=1: 1x3 floor, ALL 1 polynomials | max missed misreads with 1x3 windows: 0 | zero-column count wrong: 0 | column-structure failures: 0 | Lemma 2 failures: 0
+r=2: 3x5 floor, ALL 2 polynomials | max missed misreads with 2x3 windows: 0 | zero-column count wrong: 0 | column-structure failures: 0 | Lemma 2 failures: 0
+r=3: 7x9 floor, ALL 6 polynomials | max missed misreads with 3x3 windows: 0 | zero-column count wrong: 0 | column-structure failures: 0 | Lemma 2 failures: 0
+r=4: 15x17 floor, ALL 16 polynomials | max missed misreads with 4x3 windows: 0 | zero-column count wrong: 0 | column-structure failures: 0 | Lemma 2 failures: 0
+r=5: 31x33 floor, ALL 60 polynomials | max missed misreads with 5x3 windows: 0 | zero-column count wrong: 0 | column-structure failures: 0 | Lemma 2 failures: 0

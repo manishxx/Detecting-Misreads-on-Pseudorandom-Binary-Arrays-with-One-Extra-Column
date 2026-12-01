@@ -1,0 +1,2 @@
+(a) cyclic sequences 20736 ; tori passing 2x4: 96 ; min/median/max % 0.0 12.5 25.0
+(b) distinct (8,8;3,2) tori up to shifts: 40 ; 3x3 miss % min/median/max 1.39 5.38 15.28 ; passing 0

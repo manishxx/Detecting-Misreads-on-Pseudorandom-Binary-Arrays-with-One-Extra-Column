@@ -1,0 +1,21 @@
+== 63 x 65 floors (r=6, c=2), the first 12 primitive polynomials of degree 12
+  6x2: min 99.976  max 99.976  distinct values [99.976]
+  6x3: min 0.000  max 0.000  distinct values [0.0]
+  7x2: min 28.564  max 57.129  distinct values [28.564, 57.129]
+  8x2: min 0.000  max 37.491  distinct values [0.0, 12.497, 37.491]
+  7x3: min 0.000  max 0.000  distinct values [0.0]
+  dmin6x3: min 2.000  max 2.000  distinct values [2]
+  dmin6x4: min 3.000  max 5.000  distinct values [3, 4, 5]
+  dmin7x3: min 2.000  max 2.000  distinct values [2]
+  exact 6x2 value 1 - 1/4095 = 99.9756 %
+  7x2 rate distribution: Counter({57.1: 7, 28.6: 5})
+  8x2 rate distribution: Counter({37.5: 7, 12.5: 3, 0.0: 2})
+
+== wider windows: r x c windows read as r x (c+1)
+  r=1 c=3 floor 1x7: ALL 2 polys | miss % with +1 col: min 21.43 max 21.43 | #polys with 0%: 0 | prediction agrees on 2/2 | dist {21.43: 2}
+  r=1 c=4 floor 1x15: ALL 2 polys | miss % with +1 col: min 37.33 max 37.33 | #polys with 0%: 0 | prediction agrees on 2/2 | dist {37.33: 2}
+  r=1 c=5 floor 1x31: ALL 6 polys | miss % with +1 col: min 16.13 max 48.39 | #polys with 0%: 0 | prediction agrees on 6/6 | dist {16.13: 4, 48.39: 2}
+  r=3 c=3 floor 7x73: ALL 48 polys | miss % with +1 col: min 0.00 max 24.95 | #polys with 0%: 36 | prediction agrees on 48/48 | dist {0.0: 36, 24.95: 12}
+  r=2 c=4 floor 3x85: ALL 16 polys | miss % with +1 col: min 0.00 max 19.92 | #polys with 0%: 4 | prediction agrees on 16/16 | dist {0.0: 4, 19.92: 12}
+  r=3 c=4 floor 7x585: ALL 144 polys | miss % with +1 col: min 0.00 max 39.99 | #polys with 0%: 84 | prediction agrees on 144/144 | dist {0.0: 84, 20.0: 48, 39.99: 12}
+  r=2 c=5 floor 3x341: ALL 60 polys | miss % with +1 col: min 0.00 max 49.95 | #polys with 0%: 16 | prediction agrees on 60/60 | dist {0.0: 16, 16.65: 28, 33.3: 12, 49.95: 4}

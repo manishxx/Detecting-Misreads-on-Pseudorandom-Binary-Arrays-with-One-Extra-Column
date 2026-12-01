@@ -1,0 +1,13 @@
+== 3x5 arrays with every non-zero 2x2 window exactly once
+count: 90
+  linear=False folded-m-seq=False +1col catches all=False +1row catches all=True: 60 arrays
+  linear=True folded-m-seq=True +1col catches all=True +1row catches all=True: 30 arrays
+  non-linear +1 col miss rates (%): [(4.44, 60)]
+  Lemma 1 (edge columns and edge rows never miss): holds for all 90
+
+== 4x4 de Bruijn tori with 2x2 windows (all 16 patterns incl. zero)
+count: 32
+  missed misreads with plain 2x2 windows (should be all 64): {64: 32}
+  (missed with 2x3, missed with 3x2): {(0, 0): 32}
+  Lemma 1 holds for all: True
+  distinct up to translation: 2

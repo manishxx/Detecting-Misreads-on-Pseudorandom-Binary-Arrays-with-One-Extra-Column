@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "One More Column: detecting misreads on pseudorandom binary arrays and de Bruijn tori"
+authors:
+  - family-names: Pandey
+    given-names: Manish
+type: software
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/manishxx/Detecting-Misreads-on-Pseudorandom-Binary-Arrays-with-One-Extra-Column"
+keywords:
+  - pseudorandom binary array
+  - de Bruijn torus
+  - shift register
+  - position sensing
+  - error detection

@@ -1,0 +1,68 @@
+== primitive polynomial counts (must equal phi(2^n-1)/n)
+n=2: 1 primitive polynomials
+n=3: 2 primitive polynomials
+n=4: 2 primitive polynomials
+n=5: 6 primitive polynomials
+n=6: 6 primitive polynomials
+n=7: 18 primitive polynomials
+n=8: 16 primitive polynomials
+n=9: 48 primitive polynomials
+n=10: 60 primitive polynomials
+n=11: 176 primitive polynomials
+n=12: 144 primitive polynomials
+
+== Example 1: sequence 000111101011001
+is an m-sequence of order 4: True | obeys s[k+4]=s[k]^s[k+3] (x^4+x^3+1): True
+[[0 1 0 1 0]
+ [1 0 0 0 1]
+ [1 1 0 1 1]]
+matches Figure 1 grid: True
+every non-zero 2x2 window exactly once: True
+window 00/01 found at [(1, 2)]
+
+== Example 2: flipping each bit of the glimpse 00/01 at (1,2)
+ flip bit (row 0, col 0) -> pattern 1001 found at [(0, 3)]
+ flip bit (row 0, col 1) -> pattern 1010 found at [(2, 2)]
+ flip bit (row 1, col 0) -> pattern 1100 found at [(0, 4)]
+ flip bit (row 1, col 1) -> pattern 0000 found at nowhere (caught)
+2x3 window at (1,2): [[0, 0, 1], [0, 1, 1]]
+number of its 6 one-bit misreads that are caught: 6
+
+== Window theorem: every foldable (r,c) with n<=12, every primitive polynomial
+r=1 c=2 floor 1x3: window property holds for 1/1 polynomials
+r=2 c=1 floor 3x1: window property holds for 1/1 polynomials
+r=1 c=3 floor 1x7: window property holds for 2/2 polynomials
+r=3 c=1 floor 7x1: window property holds for 2/2 polynomials
+r=1 c=4 floor 1x15: window property holds for 2/2 polynomials
+r=2 c=2 floor 3x5: window property holds for 2/2 polynomials
+r=4 c=1 floor 15x1: window property holds for 2/2 polynomials
+r=1 c=5 floor 1x31: window property holds for 6/6 polynomials
+r=5 c=1 floor 31x1: window property holds for 6/6 polynomials
+r=1 c=6 floor 1x63: window property holds for 6/6 polynomials
+r=3 c=2 floor 7x9: window property holds for 6/6 polynomials
+r=6 c=1 floor 63x1: window property holds for 6/6 polynomials
+r=1 c=7 floor 1x127: window property holds for 18/18 polynomials
+r=7 c=1 floor 127x1: window property holds for 18/18 polynomials
+r=1 c=8 floor 1x255: window property holds for 16/16 polynomials
+r=2 c=4 floor 3x85: window property holds for 16/16 polynomials
+r=4 c=2 floor 15x17: window property holds for 16/16 polynomials
+r=8 c=1 floor 255x1: window property holds for 16/16 polynomials
+r=1 c=9 floor 1x511: window property holds for 48/48 polynomials
+r=3 c=3 floor 7x73: window property holds for 48/48 polynomials
+r=9 c=1 floor 511x1: window property holds for 48/48 polynomials
+r=1 c=10 floor 1x1023: window property holds for 60/60 polynomials
+r=2 c=5 floor 3x341: window property holds for 60/60 polynomials
+r=5 c=2 floor 31x33: window property holds for 60/60 polynomials
+r=10 c=1 floor 1023x1: window property holds for 60/60 polynomials
+r=1 c=11 floor 1x2047: window property holds for 176/176 polynomials
+r=11 c=1 floor 2047x1: window property holds for 176/176 polynomials
+r=1 c=12 floor 1x4095: window property holds for 144/144 polynomials
+r=3 c=4 floor 7x585: window property holds for 144/144 polynomials
+r=6 c=2 floor 63x65: window property holds for 144/144 polynomials
+r=12 c=1 floor 4095x1: window property holds for 144/144 polynomials
+
+== Non-foldable sizes (gcd(R,C) > 1) for reference
+(2, 3) gcd(R,C) = 3
+(4, 3) gcd(R,C) = 3
+(2, 6) gcd(R,C) = 3
+(6, 3) gcd(R,C) = 3

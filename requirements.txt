@@ -1,0 +1,2 @@
+# Needed to run the checks
+numpy>=1.26

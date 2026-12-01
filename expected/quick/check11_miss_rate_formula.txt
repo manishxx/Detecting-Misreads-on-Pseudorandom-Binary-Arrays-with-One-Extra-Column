@@ -1,0 +1,37 @@
+== A. miss-rate formula
+  7x73 (3x3), 48 registers (all): formula mismatches 0; registers by b: {0: 36, 1: 12}
+  3x85 (2x4), 16 registers (all): formula mismatches 0; registers by b: {0: 4, 1: 12}
+  3x341 (2x5), 60 registers (all): formula mismatches 0; registers by b: {0: 16, 1: 28, 2: 12, 3: 4}
+  2x3: not foldable (gcd), skipped
+== B. full-height windows catch every misread
+  3x5 read 3x2: 2 registers, worst miss rate 0.0
+  3x85 read 3x4: 16 registers, worst miss rate 0.0
+  3x341 read 3x5: 60 registers, worst miss rate 0.0
+  7x9 read 7x2: 6 registers, worst miss rate 0.0
+  7x73 read 7x3: 48 registers, worst miss rate 0.0
+  15x17 read 15x2: 16 registers, worst miss rate 0.0
+  31x33 read 31x2: 60 registers, worst miss rate 0.0
+== C. c = 2: min distance of r x cp windows >= cp - 1
+  r=2 (3x5), 2x3: 2 registers, min distance range 2..2 (bound 2)
+  r=2 (3x5), 2x4: 2 registers, min distance range 3..3 (bound 3)
+  r=2 (3x5), 2x5: 2 registers, min distance range 4..4 (bound 4)
+  r=3 (7x9), 3x3: 6 registers, min distance range 2..2 (bound 2)
+  r=3 (7x9), 3x4: 6 registers, min distance range 3..4 (bound 3)
+  r=3 (7x9), 3x5: 6 registers, min distance range 4..5 (bound 4)
+  r=3 (7x9), 3x6: 6 registers, min distance range 5..6 (bound 5)
+  r=3 (7x9), 3x7: 6 registers, min distance range 6..7 (bound 6)
+  r=3 (7x9), 3x8: 6 registers, min distance range 8..8 (bound 7)
+  r=3 (7x9), 3x9: 6 registers, min distance range 10..10 (bound 8)
+  r=4 (15x17), 4x3: 16 registers, min distance range 2..2 (bound 2)
+  r=4 (15x17), 4x4: 16 registers, min distance range 3..4 (bound 3)
+  r=4 (15x17), 4x5: 16 registers, min distance range 4..6 (bound 4)
+  r=4 (15x17), 4x6: 16 registers, min distance range 5..8 (bound 5)
+  r=4 (15x17), 4x7: 16 registers, min distance range 6..9 (bound 6)
+  r=4 (15x17), 4x8: 16 registers, min distance range 8..11 (bound 7)
+  r=4 (15x17), 4x9: 16 registers, min distance range 10..13 (bound 8)
+  r=4 (15x17), 4x10: 16 registers, min distance range 12..15 (bound 9)
+== column weights
+  3x3: column weights in {0, 4}
+  2x5: column weights in {0, 2}
+  6x2: column weights in {0, 32}
+ALL OK

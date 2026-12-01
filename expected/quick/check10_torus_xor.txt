@@ -1,0 +1,2 @@
+4x4 tori: 32 | 2x3 windows closed under XOR: 0 | 3x2: 0
+4x16 Ma torus (smallest) is torus: True | 2x4 windows closed under XOR: False
