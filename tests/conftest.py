@@ -11,7 +11,7 @@ def pytest_addoption(parser):
     parser.addoption("--full", action="store_true", default=False,
                      help="also run the paper-scale checks (about 12 minutes)")
 
-
+##
 def pytest_configure(config):
     config.addinivalue_line("markers", "full: paper-scale test, run only with --full")
     config.addinivalue_line("markers", "needs_gcc: needs a C compiler and glibc")
